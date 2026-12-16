@@ -1,63 +1,55 @@
 cell_id,shift,station,defect_code,root_cause,disposition,action
-C000009,1,FORM-01,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
 C000031,1,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
 C000033,1,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
 C000036,1,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
-C000038,1,FORM-01,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
-C000047,1,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,SCRAP,SCRAP
+C000047,1,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C000056,1,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C000103,2,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
-C000119,2,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
-C000160,3,FORM-01,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
 C000163,3,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
-C000169,3,FORM-01,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
 C000171,3,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
 C000173,3,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
 C000175,3,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
 C000184,4,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
-C000195,4,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
 C000211,4,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
-C000215,4,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
-C000232,4,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,SCRAP,SCRAP
+C000232,4,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C000250,5,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C000270,5,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
 C000301,6,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
-C000326,6,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
-C000383,7,FORM-01,SWELL,Gas evolution: electrolyte contamination or over-charge,REWORK,DEGAS_AND_RESEAL
+C000326,6,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,SCRAP,SCRAP
 C000389,7,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
-C000397,7,FORM-01,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
-C000402,7,FORM-01,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
-C000408,7,FORM-01,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
 C000442,8,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
-C000460,8,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
-C000462,8,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
-C000491,9,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
+C000491,9,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,SCRAP,SCRAP
 C000500,9,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
 C000521,9,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C000531,9,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
 C000537,9,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C000539,9,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
-C000564,10,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,SCRAP,SCRAP
+C000564,10,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C000567,10,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
-C000602,11,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
-C000604,11,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,SCRAP,SCRAP
-C000605,11,FORM-01,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
-C000649,11,FORM-01,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
+C000602,11,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,SCRAP,SCRAP
+C000604,11,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
+C000619,11,FORM-01,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
 C000654,11,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C000661,12,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
-C000707,12,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
+C000669,12,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,REWORK,DEGAS_AND_RESEAL
+C000687,12,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
+C000695,12,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
+C000708,12,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
 C000735,13,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C000742,13,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C000752,13,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
 C000790,14,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C000804,14,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
+C000807,14,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
+C000808,14,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
+C000810,14,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
+C000823,14,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
 C000825,14,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C000826,14,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
 C000831,14,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C000833,14,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
 C000835,14,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
-C000846,15,FORM-01,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
-C000862,15,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,SCRAP,SCRAP
+C000862,15,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
 C000866,15,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C000868,15,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C000874,15,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
@@ -65,249 +57,257 @@ C000883,15,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,R
 C000896,15,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C000898,15,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C000906,16,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
-C000909,16,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
+C000909,16,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,SCRAP,SCRAP
 C000921,16,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
-C000926,16,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,SCRAP,SCRAP
+C000926,16,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C000927,16,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
+C000928,16,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
 C000941,16,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
+C000944,16,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
 C000951,16,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
-C000970,17,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,SCRAP,SCRAP
+C000970,17,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C001000,17,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
-C001011,17,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
+C001011,17,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,SCRAP,SCRAP
 C001023,18,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
-C001042,18,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,SCRAP,SCRAP
+C001039,18,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
+C001042,18,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C001049,18,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
 C001069,18,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
 C001070,18,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
-C001079,18,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
-C001080,18,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,SCRAP,SCRAP
-C001105,19,FORM-01,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
-C001106,19,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
-C001112,19,FORM-01,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
+C001080,18,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
+C001106,19,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,SCRAP,SCRAP
 C001113,19,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
-C001114,19,FORM-01,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
 C001127,19,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
-C001129,19,FORM-01,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
 C001144,20,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
-C001156,20,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
+C001153,20,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
+C001156,20,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,SCRAP,SCRAP
 C001158,20,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
+C001161,20,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
+C001173,20,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
+C001174,20,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
 C001198,20,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
-C001205,21,FORM-01,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
 C001210,21,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
 C001218,21,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
-C001237,21,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
+C001222,21,FORM-01,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
+C001225,21,FORM-01,SWELL,Gas evolution: electrolyte contamination or over-charge,REWORK,DEGAS_AND_RESEAL
+C001237,21,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,SCRAP,SCRAP
 C001239,21,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C001243,21,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
 C001244,21,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
-C001258,21,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,SCRAP,SCRAP
-C001294,22,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
+C001258,21,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
+C001263,22,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,REWORK,DEGAS_AND_RESEAL
+C001267,22,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
+C001286,22,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,REWORK,DEGAS_AND_RESEAL
+C001291,22,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
+C001294,22,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,SCRAP,SCRAP
 C001319,22,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
-C001329,23,FORM-01,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
-C001344,23,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,SCRAP,SCRAP
+C001344,23,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C001352,23,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
-C001359,23,FORM-01,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
-C001366,23,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
+C001366,23,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,SCRAP,SCRAP
+C001383,24,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
+C001410,24,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
 C001411,24,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
-C001412,24,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
+C001415,24,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
 C001418,24,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
 C001434,24,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
-C001437,24,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
-C001448,25,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,SCRAP,SCRAP
-C001469,25,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
+C001437,24,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,SCRAP,SCRAP
+C001448,25,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
+C001469,25,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,SCRAP,SCRAP
+C001470,25,FORM-01,SWELL,Gas evolution: electrolyte contamination or over-charge,REWORK,DEGAS_AND_RESEAL
 C001476,25,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
-C001493,25,FORM-01,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
+C001486,25,FORM-01,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
+C001504,26,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
+C001515,26,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
 C001519,26,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C001523,26,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
 C001534,26,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
-C001550,26,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,REWORK,DEGAS_AND_RESEAL
 C001557,26,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
 C001561,27,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
 C001566,27,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
-C001606,27,FORM-01,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
+C001590,27,FORM-01,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
 C001613,27,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C001614,27,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
 C001618,27,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
+C001622,28,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
+C001623,28,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
 C001627,28,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
+C001636,28,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
+C001653,28,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
+C001659,28,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
 C001666,28,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C001674,28,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,SCRAP,SCRAP
 C001680,28,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C001694,29,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
-C001701,29,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
-C001707,29,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,SCRAP,SCRAP
-C001711,29,FORM-01,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
-C001715,29,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,SCRAP,SCRAP
+C001701,29,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,SCRAP,SCRAP
+C001707,29,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
+C001715,29,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
 C001733,29,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C001736,29,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
-C001740,29,FORM-01,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
+C001738,29,FORM-01,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
+C001741,30,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
 C001746,30,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
-C001762,30,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
+C001749,30,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
+C001757,30,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
+C001762,30,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,SCRAP,SCRAP
 C001765,30,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
-C001779,30,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
+C001774,30,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
 C001782,30,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
-C001787,30,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,SCRAP,SCRAP
+C001787,30,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
+C001792,30,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
+C001794,30,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
+C001799,30,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
 C001800,30,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C001842,31,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
-C001859,31,FORM-01,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
-C001862,32,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,SCRAP,SCRAP
+C001862,32,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
 C001871,32,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
-C001873,32,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
+C001873,32,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,SCRAP,SCRAP
 C001881,32,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
 C001885,32,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
+C001889,32,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
 C001898,32,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
-C001899,32,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,SCRAP,SCRAP
+C001899,32,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
+C001905,32,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
 C001908,32,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
-C001919,32,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
+C001919,32,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,SCRAP,SCRAP
 C001952,33,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C001983,34,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
 C001984,34,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
-C001987,34,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
+C001990,34,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
+C002013,34,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,REWORK,DEGAS_AND_RESEAL
 C002016,34,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
 C002018,34,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
+C002022,34,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
 C002024,34,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
 C002041,35,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
 C002042,35,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
+C002059,35,FORM-01,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
+C002061,35,FORM-01,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
 C002067,35,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
-C002091,35,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
-C002113,36,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,SCRAP,SCRAP
+C002091,35,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,SCRAP,SCRAP
+C002113,36,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
+C002118,36,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,REWORK,DEGAS_AND_RESEAL
 C002124,36,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
-C002152,36,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
-C002162,37,FORM-01,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
+C002127,36,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
+C002141,36,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
+C002142,36,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
+C002155,36,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
+C002185,37,FORM-01,SWELL,Gas evolution: electrolyte contamination or over-charge,REWORK,DEGAS_AND_RESEAL
 C002188,37,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
-C002208,37,FORM-01,SWELL,Gas evolution: electrolyte contamination or over-charge,REWORK,DEGAS_AND_RESEAL
+C002226,38,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
+C002231,38,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
+C002243,38,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,REWORK,DEGAS_AND_RESEAL
+C002244,38,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
+C002249,38,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
+C002250,38,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
 C002254,38,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
+C002256,38,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
 C002259,38,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C002261,38,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
-C002266,38,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
+C002262,38,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
+C002263,38,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,REWORK,DEGAS_AND_RESEAL
+C002265,38,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
+C002266,38,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,SCRAP,SCRAP
 C002267,38,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
+C002269,38,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,REWORK,DEGAS_AND_RESEAL
 C002271,38,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
-C002299,39,FORM-01,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
+C002274,38,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
+C002279,38,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
 C002305,39,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
-C002312,39,FORM-01,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
-C002320,39,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,SCRAP,SCRAP
+C002320,39,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C002326,39,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C002328,39,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
 C002339,39,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
-C002343,40,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
 C002345,40,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C002346,40,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C002349,40,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
 C002356,40,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
-C002375,40,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
 C002386,40,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C002389,40,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C002403,41,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
-C002411,41,FORM-01,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
-C002413,41,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,SCRAP,SCRAP
+C002413,41,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
 C002419,41,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C002426,41,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C002435,41,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
 C002443,41,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C002445,41,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
 C002452,41,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
-C002528,43,FORM-01,SWELL,Gas evolution: electrolyte contamination or over-charge,REWORK,DEGAS_AND_RESEAL
-C002544,43,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
-C002545,43,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,SCRAP,SCRAP
-C002549,43,FORM-01,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
+C002544,43,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,SCRAP,SCRAP
+C002545,43,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
 C002557,43,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
 C002560,43,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
 C002568,43,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
 C002573,43,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
 C002580,43,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
-C002582,44,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
+C002582,44,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,SCRAP,SCRAP
 C002586,44,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
-C002590,44,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,SCRAP,SCRAP
-C002592,44,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
+C002590,44,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C002598,44,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C002629,44,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
-C002631,44,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
 C002640,44,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
-C002648,45,FORM-01,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
 C002678,45,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
 C002683,45,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
 C002695,45,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
-C002699,45,FORM-01,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
-C002705,46,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
-C002707,46,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,SCRAP,SCRAP
+C002705,46,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,SCRAP,SCRAP
+C002707,46,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C002721,46,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
 C002730,46,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
 C002734,46,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C002741,46,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
-C002743,46,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
 C002772,47,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
 C002788,47,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C002792,47,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
 C002795,47,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C002806,47,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
-C002834,48,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
 C002843,48,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C002850,48,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C002853,48,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
 C002855,48,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C002877,48,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C002880,48,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
-C002884,49,FORM-01,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
 C002886,49,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
 C002919,49,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
 C002932,49,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
-C002958,50,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
+C002936,49,FORM-01,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
+C002958,50,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,SCRAP,SCRAP
 C002967,50,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
-C002976,50,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
 C002996,50,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C003005,51,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C003018,51,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
 C003025,51,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C003045,51,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C003048,51,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
-C003051,51,FORM-01,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
 C003057,51,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C003093,52,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
-C003098,52,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
+C003098,52,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,SCRAP,SCRAP
 C003111,52,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
-C003113,52,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
 C003126,53,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
 C003160,53,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
 C003164,53,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
 C003171,53,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C003173,53,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
-C003185,54,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
 C003218,54,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C003229,54,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
 C003248,55,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
-C003250,55,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
+C003250,55,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,SCRAP,SCRAP
 C003252,55,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
 C003260,55,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C003269,55,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
 C003276,55,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
-C003278,55,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,SCRAP,SCRAP
-C003283,55,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
-C003291,55,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
-C003292,55,FORM-01,SWELL,Gas evolution: electrolyte contamination or over-charge,REWORK,DEGAS_AND_RESEAL
+C003278,55,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
+C003283,55,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,SCRAP,SCRAP
+C003291,55,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,SCRAP,SCRAP
 C003301,56,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
-C003320,56,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
-C003322,56,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
-C003325,56,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
 C003340,56,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C003353,56,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
-C003357,56,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,SCRAP,SCRAP
-C003375,57,FORM-01,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
+C003357,56,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C003395,57,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
-C003438,58,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
 C003466,58,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C003471,58,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
-C003479,58,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
-C003484,59,FORM-01,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
-C003485,59,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,SCRAP,SCRAP
-C003490,59,FORM-01,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
-C003499,59,FORM-01,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
-C003505,59,FORM-01,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
-C003525,59,FORM-01,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
+C003485,59,FORM-01,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
+C003487,59,FORM-01,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
 C003532,59,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
-C003534,59,FORM-01,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
 C003540,59,FORM-01,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
-C003545,60,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP
 C003562,60,FORM-02,CAP_FADE,SEI build-up imbalance; possible high formation temp,REWORK,EXTENDED_AGING
 C003572,60,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
-C003575,60,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,REWORK,DEGAS_AND_RESEAL
 C003577,60,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
 C003590,60,FORM-02,LOW_OCV,Insufficient formation charge / electrolyte wetting,REWORK,RE-FORMATION
-C003595,60,FORM-02,SWELL,Gas evolution: electrolyte contamination or over-charge,SCRAP,SCRAP

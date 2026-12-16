@@ -2,8 +2,8 @@
 Generate a simulated cell-formation defect log for an LFP pouch-cell line.
 
 - 3,600 cells formed across 60 shifts on 2 formation stations.
-- Deterministic defect injection produces ~318 non-conforming cells across
-  three failure modes (low OCV, capacity fade, swelling), each with a
+- Defect injection (318 cells; 312 measure out of spec and are non-conforming)
+  across three failure modes (low OCV, capacity fade, swelling), each with a
   realistic disposition split (rework vs scrap).
 """
 import numpy as np
@@ -52,8 +52,17 @@ idx2 = RNG.choice(remaining, size=CAP_FADE, replace=False)
 df.loc[idx2, "capacity_Ah"] = RNG.normal(48.9, 0.35, CAP_FADE).round(3)
 df.loc[idx2, "defect_code"] = "CAP_FADE"
 
+# Swelling is a station excursion: most cases on FORM-02 during shifts 12-38
+# (sense-lead fault, see docs/5whys_rca_swelling.md); a few background cases on FORM-01.
 remaining = remaining.difference(idx2)
-idx3 = RNG.choice(remaining, size=SWELL, replace=False)
+SWELL_EXCURSION = 60
+free = df.index.isin(remaining)
+pool_excursion = df.index[free & (df.station == "FORM-02") & df["shift"].between(12, 38)]
+pool_background = df.index[free & (df.station == "FORM-01")]
+idx3 = np.concatenate([
+    RNG.choice(pool_excursion, size=SWELL_EXCURSION, replace=False),
+    RNG.choice(pool_background, size=SWELL - SWELL_EXCURSION, replace=False),
+])
 df.loc[idx3, "thickness_mm"] = RNG.normal(10.48, 0.04, SWELL).round(3)
 df.loc[idx3, "defect_code"] = "SWELL"
 
@@ -62,6 +71,8 @@ df["ocv_in_spec"] = df.ocv_V.between(3.33, 3.36)
 df["cap_in_spec"] = df.capacity_Ah.between(49.5, 51.0)
 df["thk_in_spec"] = df.thickness_mm.between(10.05, 10.35)
 df["is_nonconforming"] = ~(df.ocv_in_spec & df.cap_in_spec & df.thk_in_spec)
+# An injected defect that still measures in spec is a conforming cell
+df.loc[~df.is_nonconforming, "defect_code"] = None
 
 df.to_csv("data/cells.csv", index=False)
 print(f"wrote data/cells.csv: {len(df)} cells, "

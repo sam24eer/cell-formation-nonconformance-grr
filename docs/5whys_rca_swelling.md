@@ -1,51 +1,50 @@
 # Root-Cause Analysis: Cell Swelling (Thickness > 10.35 mm)
 
-**Event:** 72 pouch cells flagged on the FORM-02 formation station across shifts 12-38
-with post-formation thickness exceeding the 10.35 mm USL.
-**Analyst:** S. Kadi  **Reviewers:** Process Eng. lead, Quality lead
+**Event:** 60 pouch cells formed on station FORM-02 during shifts 12-38 exceeded the
+10.35 mm thickness USL after formation.
+**Analyst:** S. Kadi  **Date:** 2026-12-14
+**Data:** `data/cells.csv` (portfolio project, simulated line data)
 
 ## 1. Problem statement
-Swelling exceeded 1.0% of cells on FORM-02 for 4 consecutive shifts, versus a
-baseline of ~0.3% on FORM-01. Swollen cells cannot meet the module assembly
-thickness envelope and are normally non-recoverable.
+FORM-02 swelled 60 of 840 cells (7.1%) during shifts 12-38. Over the full run, FORM-01
+swelled 12 of 1,800 cells (0.7%). Swollen cells cannot meet the module thickness
+envelope and are rarely recoverable: 61 of the 72 swollen cells were scrapped.
 
 ## 2. 5 Whys
 1. **Why did the cells swell?**
-   Internal gas evolved during formation.
-2. **Why did gas evolve?**
-   Electrolyte decomposition during the first high-SOC charge step.
-3. **Why did the electrolyte decompose at that SOC?**
-   The formation profile applied a higher-than-spec charge voltage (4.22 V vs
-   4.20 V setpoint) during step 3.
-4. **Why was the applied voltage higher than setpoint?**
-   The cable harness at FORM-02 showed 18 mohm of added contact resistance from a
-   loose Anderson connector; the station controller compensated by raising the
-   bus voltage, but the per-channel sense lead was mis-wired and did not see
-   the correction, so the cell voltage drifted up.
-5. **Why wasn't the mis-wiring caught at commissioning?**
-   The qualification checklist for FORM-02 did not include a 4-wire Kelvin check
-   on the sense leads; the qualification schedule had been inherited from FORM-01
-   where the harness was factory-assembled.
+   Gas formed inside the cell during formation.
+2. **Why did gas form?**
+   The electrolyte decomposed during the constant-voltage step of the first charge.
+3. **Why did the electrolyte decompose?**
+   Cells on FORM-02 were held at about 3.70 V instead of the 3.65 V LFP charge cutoff.
+4. **Why was the cell voltage above the cutoff?**
+   A loose connector added contact resistance to the FORM-02 harness. The controller
+   raised the output voltage to compensate, but a mis-wired sense lead meant it never
+   saw the true cell voltage, so the cells were overcharged.
+5. **Why was the mis-wiring not caught at qualification?**
+   The FORM-02 qualification checklist was copied from FORM-01, whose harness was
+   factory-assembled, and it did not include a 4-wire (Kelvin) check of the sense leads.
 
-## 3. Fishbone (summary)
-- **Machine:** FORM-02 harness, Anderson connector, sense-lead mis-wiring.
-- **Method:** Qualification checklist missing 4-wire Kelvin check.
-- **Material:** Electrolyte batch within spec (verified against incoming CoA).
-- **Measurement:** Thickness gauge R&R acceptable post-fix (8.4% of tolerance).
-- **Manpower:** No operator deviation from SOP.
-- **Environment:** Clean-room humidity in range.
+## 3. Fishbone summary
+- **Machine:** FORM-02 harness connector and sense-lead wiring.
+- **Method:** Qualification checklist missing a 4-wire sense-lead check.
+- **Material:** Electrolyte lot within spec (checked against the supplier certificate).
+- **Measurement:** Thickness gauge capable after the Gauge R&R fix (8.4% of tolerance),
+  so the swelling is real and not a gauge artifact.
+- **Manpower:** No operator deviation from the SOP.
+- **Environment:** Dry-room humidity in range.
 
 ## 4. Countermeasures
-| # | Action | Owner | Due | Status |
-|---|--------|-------|-----|--------|
-| 1 | Re-terminate Anderson connector; rework sense-lead wiring on FORM-02 | Maint. | +1 d | Done |
-| 2 | Add 4-wire Kelvin check to station qualification checklist (QUAL-FORM-002) | Process Eng. | +3 d | Done |
-| 3 | Re-qualify all 4 formation stations against the revised checklist | Process Eng. | +7 d | In progress |
-| 4 | Monitor swelling rate by station on the daily yield dashboard | Quality | ongoing | Done |
+| # | Action | Owner | Status |
+|---|--------|-------|--------|
+| 1 | Re-terminate the connector and correct the sense-lead wiring on FORM-02 | Maintenance | Done |
+| 2 | Add a 4-wire sense-lead check to the station qualification checklist | Process Eng. | Done |
+| 3 | Re-qualify every formation station against the revised checklist | Process Eng. | In progress |
+| 4 | Track swelling % by station on the daily yield dashboard, alert above 0.5% | Quality | Done |
 
 ## 5. Verification
-- 300 cells formed on FORM-02 after the fix; swelling rate 0.0% (0 / 300).
-- Dashboard tile added: "Swelling % by station" with amber threshold at 0.5%.
+After the fix, FORM-02 formed 660 cells in shifts 39-60 with zero swelling.
 
-## 6. Closure
-NCR closed 2026-11-15. CAPA reference: CAPA-2026-0117.
+## 6. Disposition of affected cells
+All 72 swollen cells were quarantined and dispositioned through `src/disposition.py`:
+11 recovered by degas and reseal, 61 scrapped.

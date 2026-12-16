@@ -9,7 +9,7 @@ Two studies are run back-to-back:
   (B) AFTER fixturing fix + SOP retraining.
 
 A %GR&R under 10% is excellent; 10-30% marginal; > 30% unacceptable.
-Target improvement: 38% -> 11% of tolerance.
+Result with the installed seed: 43.5% -> 8.4% of tolerance.
 """
 import numpy as np
 import pandas as pd

@@ -10,9 +10,10 @@ An end-to-end, synthetic-but-realistic study of a lithium-iron-phosphate (LFP) p
    root cause, action).
 3. Runs a **Gauge R&R (ANOVA method)** on the thickness measurement station before
    and after a fixturing fix + SOP retraining.
-4. Writes a Power-BI-ready star-schema (fact + dim CSVs, daily yield rollup, KPI tile
+4. Writes a Power BI-ready star schema (fact + dim CSVs, daily yield rollup, KPI tile
    values) plus a MySQL schema.
-5. Includes a signed-off **5 Whys RCA** document for the swelling failure mode.
+5. Includes a **5 Whys RCA** write-up for a swelling excursion on station FORM-02
+   (60 of 840 cells, 7.1%, during shifts 12-38; zero after the fix).
 
 ## Headline results (installed seed)
 
@@ -21,8 +22,8 @@ An end-to-end, synthetic-but-realistic study of a lithium-iron-phosphate (LFP) p
 |---|---|
 | Cells formed | 3,600 |
 | Non-conforming | **312** (8.67%) |
-| Routed to REWORK | **219** (70.2% of NC) |
-| Routed to SCRAP  | **93**  (29.8% of NC) |
+| Routed to REWORK | **224** (71.8% of NC) |
+| Routed to SCRAP  | **88**  (28.2% of NC) |
 | First-pass yield | 91.33% |
 
 **Gauge R&R, thickness station (3 operators x 10 cells x 2 trials, tolerance = 0.30 mm)**
@@ -31,8 +32,8 @@ An end-to-end, synthetic-but-realistic study of a lithium-iron-phosphate (LFP) p
 | BEFORE | **43.5%** | 1 | Unacceptable |
 | AFTER  | **8.4%**  | 9 | Capable (< 10%) |
 
-Measurement variation collapsed by ~5x after re-fixturing the probe and retraining
-the 3 operators on the thickness-measurement SOP.
+In the simulated AFTER study, re-fixturing the probe and retraining the 3 operators on
+the thickness-measurement SOP cut measurement variation about 5x.
 
 ## Repo layout
 ```
@@ -45,7 +46,7 @@ cell-formation-nonconformance-grr/
 ├── sql/
 │   └── schema.sql           # MySQL star schema + two reporting views
 ├── docs/
-│   └── 5whys_rca_swelling.md   # Signed-off RCA + CAPA for the swelling failure mode
+│   └── 5whys_rca_swelling.md   # 5 Whys / fishbone RCA + countermeasures for swelling
 ├── data/                    # cells.csv, grr_measurements.csv (generated)
 ├── outputs/
 │   ├── dispositions.csv
