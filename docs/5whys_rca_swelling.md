@@ -2,7 +2,7 @@
 
 **Event:** 72 pouch cells flagged on the FORM-02 formation station across shifts 12-38
 with post-formation thickness exceeding the 10.35 mm USL.
-**Analyst:** K. Bandekar  **Reviewers:** Process Eng. lead, Quality lead
+**Analyst:** S. Kadi  **Reviewers:** Process Eng. lead, Quality lead
 
 ## 1. Problem statement
 Swelling exceeded 1.0% of cells on FORM-02 for 4 consecutive shifts, versus a
@@ -31,7 +31,7 @@ thickness envelope and are normally non-recoverable.
 - **Machine:** FORM-02 harness, Anderson connector, sense-lead mis-wiring.
 - **Method:** Qualification checklist missing 4-wire Kelvin check.
 - **Material:** Electrolyte batch within spec (verified against incoming CoA).
-- **Measurement:** Thickness gauge R&R acceptable post-fix (11% of tolerance).
+- **Measurement:** Thickness gauge R&R acceptable post-fix (8.4% of tolerance).
 - **Manpower:** No operator deviation from SOP.
 - **Environment:** Clean-room humidity in range.
 
