@@ -1,0 +1,3 @@
+,sd_repeatability,sd_reproducibility,sd_grr,sd_part,sd_total,pct_study_var,pct_tolerance,ndc
+BEFORE,0.00949,0.01956,0.02174,0.01701,0.0276,78.76,43.48,1.0
+AFTER,0.00326,0.00267,0.00422,0.02766,0.02798,15.07,8.43,9.0

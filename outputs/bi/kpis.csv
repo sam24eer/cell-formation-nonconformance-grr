@@ -1,0 +1,9 @@
+,0
+total_cells,3600.0
+nonconforming_cells,312.0
+nc_rate_pct,8.67
+rework_cells,219.0
+scrap_cells,93.0
+rework_pct_of_nc,70.2
+scrap_pct_of_nc,29.8
+first_pass_yield_pct,91.33

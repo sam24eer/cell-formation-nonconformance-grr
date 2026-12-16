@@ -1,0 +1,4 @@
+defect_code,defect_group,description
+LOW_OCV,Electrical,Open-circuit voltage below spec after formation
+CAP_FADE,Electrical,Capacity below spec on first discharge
+SWELL,Mechanical,Cell thickness above spec (gas evolution)
